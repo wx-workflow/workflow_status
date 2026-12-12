@@ -1,0 +1,1774 @@
+{
+  "experiment": "global10km",
+  "cluster": "gaeac6",
+  "updated_at": "2026-12-12T19:00:27Z",
+  "monitor_host": "gaea68",
+  "cycles": [
+    {
+      "cdate": "202612040000",
+      "cycle_state": "Done",
+      "activated": "Dec 04 2026 00:00:00",
+      "deactivated": "Dec 04 2026 18:15:06",
+      "wall_time_min": 1095.1,
+      "tasks": []
+    },
+    {
+      "cdate": "202612050000",
+      "cycle_state": "Done",
+      "activated": "Dec 05 2026 00:00:00",
+      "deactivated": "Dec 05 2026 18:35:08",
+      "wall_time_min": 1115.1,
+      "tasks": [
+        {
+          "name": "ungrib_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224261970",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 10.0
+        },
+        {
+          "name": "ic",
+          "state": "SUCCEEDED",
+          "jobid": "224262110",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 108.0
+        },
+        {
+          "name": "prep_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224262201",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 5.0
+        },
+        {
+          "name": "fcst",
+          "state": "SUCCEEDED",
+          "jobid": "224262342",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 42024.0
+        },
+        {
+          "name": "mpassit_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224263933",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2649.0
+        },
+        {
+          "name": "upp_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224264880",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1294.0
+        },
+        {
+          "name": "mpassit_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224265362",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2148.0
+        },
+        {
+          "name": "upp_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224266080",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1039.0
+        },
+        {
+          "name": "mpassit_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224266733",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2124.0
+        },
+        {
+          "name": "upp_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224267453",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1051.0
+        },
+        {
+          "name": "mpassit_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224268155",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2185.0
+        },
+        {
+          "name": "upp_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224268941",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1041.0
+        },
+        {
+          "name": "mpassit_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224269559",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2165.0
+        },
+        {
+          "name": "upp_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224270520",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1061.0
+        },
+        {
+          "name": "mpassit_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224271068",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2156.0
+        },
+        {
+          "name": "upp_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224272006",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1050.0
+        },
+        {
+          "name": "mpassit_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224272206",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2117.0
+        },
+        {
+          "name": "upp_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224273019",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1057.0
+        },
+        {
+          "name": "mpassit_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224273689",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2134.0
+        },
+        {
+          "name": "upp_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224274611",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1043.0
+        },
+        {
+          "name": "mpassit_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224274973",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2136.0
+        },
+        {
+          "name": "upp_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224275711",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1061.0
+        },
+        {
+          "name": "mpassit_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224276315",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2108.0
+        },
+        {
+          "name": "upp_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224277043",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1050.0
+        },
+        {
+          "name": "graphics_full",
+          "state": "SUCCEEDED",
+          "jobid": "224277342",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1570.0
+        },
+        {
+          "name": "archive",
+          "state": "SUCCEEDED",
+          "jobid": "76473027",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 3706.0
+        }
+      ]
+    },
+    {
+      "cdate": "202612060000",
+      "cycle_state": "Done",
+      "activated": "Dec 06 2026 00:00:00",
+      "deactivated": "Dec 06 2026 14:40:05",
+      "wall_time_min": 880.1,
+      "tasks": [
+        {
+          "name": "ungrib_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224286102",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 12.0
+        },
+        {
+          "name": "ic",
+          "state": "SUCCEEDED",
+          "jobid": "224286230",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 111.0
+        },
+        {
+          "name": "prep_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224286487",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 6.0
+        },
+        {
+          "name": "fcst",
+          "state": "SUCCEEDED",
+          "jobid": "224286598",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 42158.0
+        },
+        {
+          "name": "mpassit_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224288088",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2629.0
+        },
+        {
+          "name": "upp_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224288987",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1293.0
+        },
+        {
+          "name": "mpassit_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224289474",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2111.0
+        },
+        {
+          "name": "upp_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224290336",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1043.0
+        },
+        {
+          "name": "mpassit_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224290868",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2102.0
+        },
+        {
+          "name": "upp_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224291481",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1040.0
+        },
+        {
+          "name": "mpassit_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224292107",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2109.0
+        },
+        {
+          "name": "upp_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224292928",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1042.0
+        },
+        {
+          "name": "mpassit_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224293353",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2114.0
+        },
+        {
+          "name": "upp_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224294221",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1046.0
+        },
+        {
+          "name": "mpassit_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224294728",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2109.0
+        },
+        {
+          "name": "upp_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224295431",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1049.0
+        },
+        {
+          "name": "mpassit_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224295949",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2127.0
+        },
+        {
+          "name": "upp_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224296821",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1037.0
+        },
+        {
+          "name": "mpassit_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224297453",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2108.0
+        },
+        {
+          "name": "upp_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224298201",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1041.0
+        },
+        {
+          "name": "mpassit_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224298865",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2119.0
+        },
+        {
+          "name": "upp_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224299563",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1037.0
+        },
+        {
+          "name": "mpassit_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224300142",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2103.0
+        },
+        {
+          "name": "upp_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224300931",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1042.0
+        },
+        {
+          "name": "graphics_full",
+          "state": "SUCCEEDED",
+          "jobid": "224301408",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1544.0
+        },
+        {
+          "name": "archive",
+          "state": "SUCCEEDED",
+          "jobid": "76489367",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 4615.0
+        }
+      ]
+    },
+    {
+      "cdate": "202612070000",
+      "cycle_state": "Done",
+      "activated": "Dec 07 2026 00:00:00",
+      "deactivated": "Dec 07 2026 13:50:12",
+      "wall_time_min": 830.2,
+      "tasks": [
+        {
+          "name": "ungrib_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224313168",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 12.0
+        },
+        {
+          "name": "ic",
+          "state": "SUCCEEDED",
+          "jobid": "224313242",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 111.0
+        },
+        {
+          "name": "prep_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224313542",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 5.0
+        },
+        {
+          "name": "fcst",
+          "state": "SUCCEEDED",
+          "jobid": "224313663",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 42161.0
+        },
+        {
+          "name": "mpassit_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224314719",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2625.0
+        },
+        {
+          "name": "upp_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224315616",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1301.0
+        },
+        {
+          "name": "mpassit_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224316107",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2099.0
+        },
+        {
+          "name": "upp_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224316762",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1040.0
+        },
+        {
+          "name": "mpassit_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224317289",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2108.0
+        },
+        {
+          "name": "upp_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224317994",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1038.0
+        },
+        {
+          "name": "mpassit_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224318388",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2103.0
+        },
+        {
+          "name": "upp_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224319203",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1042.0
+        },
+        {
+          "name": "mpassit_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224319816",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2104.0
+        },
+        {
+          "name": "upp_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224320761",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1045.0
+        },
+        {
+          "name": "mpassit_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224321267",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2098.0
+        },
+        {
+          "name": "upp_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224321870",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1042.0
+        },
+        {
+          "name": "mpassit_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224322547",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2115.0
+        },
+        {
+          "name": "upp_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224323399",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1054.0
+        },
+        {
+          "name": "mpassit_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224323838",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2100.0
+        },
+        {
+          "name": "upp_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224324612",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1048.0
+        },
+        {
+          "name": "mpassit_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224324932",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2128.0
+        },
+        {
+          "name": "upp_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224325532",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1047.0
+        },
+        {
+          "name": "mpassit_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224326180",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2162.0
+        },
+        {
+          "name": "upp_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224326878",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1076.0
+        },
+        {
+          "name": "graphics_full",
+          "state": "SUCCEEDED",
+          "jobid": "224327295",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1569.0
+        },
+        {
+          "name": "archive",
+          "state": "SUCCEEDED",
+          "jobid": "76515233",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1561.0
+        }
+      ]
+    },
+    {
+      "cdate": "202612080000",
+      "cycle_state": "Done",
+      "activated": "Dec 08 2026 00:00:00",
+      "deactivated": "Dec 08 2026 14:45:09",
+      "wall_time_min": 885.1,
+      "tasks": [
+        {
+          "name": "ungrib_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224345257",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 13.0
+        },
+        {
+          "name": "ic",
+          "state": "SUCCEEDED",
+          "jobid": "224345386",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 105.0
+        },
+        {
+          "name": "prep_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224345753",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 6.0
+        },
+        {
+          "name": "fcst",
+          "state": "SUCCEEDED",
+          "jobid": "224345888",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 45038.0
+        },
+        {
+          "name": "mpassit_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224348748",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2658.0
+        },
+        {
+          "name": "upp_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224350085",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1291.0
+        },
+        {
+          "name": "mpassit_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224350703",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2124.0
+        },
+        {
+          "name": "upp_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224351826",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1043.0
+        },
+        {
+          "name": "mpassit_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224352997",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2126.0
+        },
+        {
+          "name": "upp_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224354728",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1057.0
+        },
+        {
+          "name": "mpassit_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224355647",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2164.0
+        },
+        {
+          "name": "upp_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224356964",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1042.0
+        },
+        {
+          "name": "mpassit_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224357706",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2105.0
+        },
+        {
+          "name": "upp_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224358686",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1057.0
+        },
+        {
+          "name": "mpassit_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224359724",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2128.0
+        },
+        {
+          "name": "upp_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224360816",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1042.0
+        },
+        {
+          "name": "mpassit_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224361729",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2138.0
+        },
+        {
+          "name": "upp_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224362777",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1067.0
+        },
+        {
+          "name": "mpassit_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224363556",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2117.0
+        },
+        {
+          "name": "upp_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224364177",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1044.0
+        },
+        {
+          "name": "mpassit_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224365002",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2109.0
+        },
+        {
+          "name": "upp_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224366543",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1051.0
+        },
+        {
+          "name": "mpassit_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224367608",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2152.0
+        },
+        {
+          "name": "upp_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224369015",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1046.0
+        },
+        {
+          "name": "graphics_full",
+          "state": "SUCCEEDED",
+          "jobid": "224370660",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1565.0
+        },
+        {
+          "name": "archive",
+          "state": "SUCCEEDED",
+          "jobid": "76547440",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 8.0
+        }
+      ]
+    },
+    {
+      "cdate": "202612090000",
+      "cycle_state": "Done",
+      "activated": "Dec 09 2026 00:00:00",
+      "deactivated": "Dec 09 2026 14:05:24",
+      "wall_time_min": 845.4,
+      "tasks": [
+        {
+          "name": "ungrib_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224406558",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 12.0
+        },
+        {
+          "name": "ic",
+          "state": "SUCCEEDED",
+          "jobid": "224406656",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 111.0
+        },
+        {
+          "name": "prep_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224406955",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 6.0
+        },
+        {
+          "name": "fcst",
+          "state": "SUCCEEDED",
+          "jobid": "224407059",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 42122.0
+        },
+        {
+          "name": "mpassit_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224409185",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2636.0
+        },
+        {
+          "name": "upp_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224410299",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1295.0
+        },
+        {
+          "name": "mpassit_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224410889",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2158.0
+        },
+        {
+          "name": "upp_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224411842",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1062.0
+        },
+        {
+          "name": "mpassit_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224412619",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2136.0
+        },
+        {
+          "name": "upp_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224413961",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1052.0
+        },
+        {
+          "name": "mpassit_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224414386",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2200.0
+        },
+        {
+          "name": "upp_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224415533",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1059.0
+        },
+        {
+          "name": "mpassit_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224416077",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2127.0
+        },
+        {
+          "name": "upp_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224417001",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1042.0
+        },
+        {
+          "name": "mpassit_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224417275",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2127.0
+        },
+        {
+          "name": "upp_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224417961",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1042.0
+        },
+        {
+          "name": "mpassit_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224418575",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2137.0
+        },
+        {
+          "name": "upp_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224419957",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1046.0
+        },
+        {
+          "name": "mpassit_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224420645",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2150.0
+        },
+        {
+          "name": "upp_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224421629",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1043.0
+        },
+        {
+          "name": "mpassit_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224422215",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2164.0
+        },
+        {
+          "name": "upp_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224423140",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1050.0
+        },
+        {
+          "name": "mpassit_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224423724",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2130.0
+        },
+        {
+          "name": "upp_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224424538",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1041.0
+        },
+        {
+          "name": "graphics_full",
+          "state": "SUCCEEDED",
+          "jobid": "224427800",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1568.0
+        },
+        {
+          "name": "archive",
+          "state": "SUCCEEDED",
+          "jobid": "76574078",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2555.0
+        }
+      ]
+    },
+    {
+      "cdate": "202612100000",
+      "cycle_state": "Done",
+      "activated": "Dec 10 2026 00:00:00",
+      "deactivated": "Dec 10 2026 13:50:13",
+      "wall_time_min": 830.2,
+      "tasks": [
+        {
+          "name": "ungrib_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224443844",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 13.0
+        },
+        {
+          "name": "ic",
+          "state": "SUCCEEDED",
+          "jobid": "224443958",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 110.0
+        },
+        {
+          "name": "prep_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224444374",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 8.0
+        },
+        {
+          "name": "fcst",
+          "state": "SUCCEEDED",
+          "jobid": "224444504",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 42022.0
+        },
+        {
+          "name": "mpassit_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224447572",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2664.0
+        },
+        {
+          "name": "upp_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224448600",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1299.0
+        },
+        {
+          "name": "mpassit_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224448905",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2125.0
+        },
+        {
+          "name": "upp_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224449917",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1038.0
+        },
+        {
+          "name": "mpassit_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224451145",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2206.0
+        },
+        {
+          "name": "upp_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224452831",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1048.0
+        },
+        {
+          "name": "mpassit_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224453733",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2127.0
+        },
+        {
+          "name": "upp_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224454681",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1045.0
+        },
+        {
+          "name": "mpassit_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224455396",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2110.0
+        },
+        {
+          "name": "upp_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224456219",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1048.0
+        },
+        {
+          "name": "mpassit_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224456728",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2141.0
+        },
+        {
+          "name": "upp_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224457600",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1048.0
+        },
+        {
+          "name": "mpassit_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224458074",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2146.0
+        },
+        {
+          "name": "upp_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224459269",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1047.0
+        },
+        {
+          "name": "mpassit_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224459859",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2127.0
+        },
+        {
+          "name": "upp_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224460537",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1044.0
+        },
+        {
+          "name": "mpassit_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224461182",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2132.0
+        },
+        {
+          "name": "upp_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224462007",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1043.0
+        },
+        {
+          "name": "mpassit_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224462732",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2269.0
+        },
+        {
+          "name": "upp_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224463580",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1041.0
+        },
+        {
+          "name": "graphics_full",
+          "state": "SUCCEEDED",
+          "jobid": "224464166",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1574.0
+        },
+        {
+          "name": "archive",
+          "state": "SUCCEEDED",
+          "jobid": "76591918",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1093.0
+        }
+      ]
+    },
+    {
+      "cdate": "202612110000",
+      "cycle_state": "Done",
+      "activated": "Dec 11 2026 00:00:00",
+      "deactivated": "Dec 11 2026 13:50:08",
+      "wall_time_min": 830.1,
+      "tasks": [
+        {
+          "name": "ungrib_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224480495",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 13.0
+        },
+        {
+          "name": "ic",
+          "state": "SUCCEEDED",
+          "jobid": "224480583",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 113.0
+        },
+        {
+          "name": "prep_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224481053",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 6.0
+        },
+        {
+          "name": "fcst",
+          "state": "SUCCEEDED",
+          "jobid": "224481142",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 42025.0
+        },
+        {
+          "name": "mpassit_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224483497",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2771.0
+        },
+        {
+          "name": "upp_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224484508",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1318.0
+        },
+        {
+          "name": "mpassit_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224484933",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2163.0
+        },
+        {
+          "name": "upp_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224485701",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1049.0
+        },
+        {
+          "name": "mpassit_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224486404",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2140.0
+        },
+        {
+          "name": "upp_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224487502",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1043.0
+        },
+        {
+          "name": "mpassit_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224488034",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2130.0
+        },
+        {
+          "name": "upp_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224488706",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1038.0
+        },
+        {
+          "name": "mpassit_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224489407",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2128.0
+        },
+        {
+          "name": "upp_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224490165",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1048.0
+        },
+        {
+          "name": "mpassit_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224490584",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2121.0
+        },
+        {
+          "name": "upp_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224491446",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1065.0
+        },
+        {
+          "name": "mpassit_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224491909",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2180.0
+        },
+        {
+          "name": "upp_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224492856",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1049.0
+        },
+        {
+          "name": "mpassit_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224493527",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2164.0
+        },
+        {
+          "name": "upp_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224494490",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1054.0
+        },
+        {
+          "name": "mpassit_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224495363",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2183.0
+        },
+        {
+          "name": "upp_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224496266",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1058.0
+        },
+        {
+          "name": "mpassit_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224496987",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2202.0
+        },
+        {
+          "name": "upp_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224497654",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1038.0
+        },
+        {
+          "name": "graphics_full",
+          "state": "SUCCEEDED",
+          "jobid": "224497997",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1578.0
+        },
+        {
+          "name": "archive",
+          "state": "SUCCEEDED",
+          "jobid": "76604820",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1159.0
+        }
+      ]
+    },
+    {
+      "cdate": "202612120000",
+      "cycle_state": "Done",
+      "activated": "Dec 12 2026 00:00:00",
+      "deactivated": "Dec 12 2026 13:50:11",
+      "wall_time_min": 830.2,
+      "tasks": [
+        {
+          "name": "ungrib_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224517757",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 14.0
+        },
+        {
+          "name": "ic",
+          "state": "SUCCEEDED",
+          "jobid": "224517854",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 121.0
+        },
+        {
+          "name": "prep_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224518131",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 6.0
+        },
+        {
+          "name": "fcst",
+          "state": "SUCCEEDED",
+          "jobid": "224518338",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 42034.0
+        },
+        {
+          "name": "mpassit_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224520306",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2795.0
+        },
+        {
+          "name": "upp_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224521842",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1315.0
+        },
+        {
+          "name": "mpassit_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224522329",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2111.0
+        },
+        {
+          "name": "upp_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224523241",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1045.0
+        },
+        {
+          "name": "mpassit_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224524179",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2121.0
+        },
+        {
+          "name": "upp_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224524762",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1038.0
+        },
+        {
+          "name": "mpassit_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224525368",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2197.0
+        },
+        {
+          "name": "upp_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224526007",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1053.0
+        },
+        {
+          "name": "mpassit_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224526535",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2109.0
+        },
+        {
+          "name": "upp_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224527228",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1046.0
+        },
+        {
+          "name": "mpassit_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224527821",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2111.0
+        },
+        {
+          "name": "upp_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224528720",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1042.0
+        },
+        {
+          "name": "mpassit_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224529302",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2112.0
+        },
+        {
+          "name": "upp_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224530215",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1046.0
+        },
+        {
+          "name": "mpassit_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224530879",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2115.0
+        },
+        {
+          "name": "upp_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224531631",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1053.0
+        },
+        {
+          "name": "mpassit_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224532393",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2100.0
+        },
+        {
+          "name": "upp_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224533326",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1045.0
+        },
+        {
+          "name": "mpassit_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224533938",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2100.0
+        },
+        {
+          "name": "upp_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224534806",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1045.0
+        },
+        {
+          "name": "graphics_full",
+          "state": "SUCCEEDED",
+          "jobid": "224535206",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1557.0
+        },
+        {
+          "name": "archive",
+          "state": "SUCCEEDED",
+          "jobid": "76621534",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1667.0
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_cycles": 9,
+    "active_cycles": 0,
+    "done_cycles": 9,
+    "total_tasks": 208,
+    "succeeded": 208,
+    "running": 0,
+    "queued": 0,
+    "submitting": 0,
+    "waiting": 0,
+    "expired": 0,
+    "dead": 0,
+    "other": 0
+  },
+  "alerts": {
+    "dead_jobs": [],
+    "stall": true,
+    "stall_since": 1797083710,
+    "hung_jobs": []
+  },
+  "default": true,
+  "default_exp": "gaeac6/global10km"
+}
