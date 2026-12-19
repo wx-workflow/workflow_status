@@ -1,0 +1,383 @@
+{
+  "experiment": "global10km",
+  "cluster": "gaeac6",
+  "updated_at": "2026-12-19T19:05:07Z",
+  "monitor_host": "gaea68",
+  "cycles": [
+    {
+      "cdate": "202612040000",
+      "cycle_state": "Done",
+      "activated": "Dec 04 2026 00:00:00",
+      "deactivated": "Dec 04 2026 18:15:06",
+      "wall_time_min": 1095.1,
+      "tasks": []
+    },
+    {
+      "cdate": "202612050000",
+      "cycle_state": "Done",
+      "activated": "Dec 05 2026 00:00:00",
+      "deactivated": "Dec 05 2026 18:35:08",
+      "wall_time_min": 1115.1,
+      "tasks": []
+    },
+    {
+      "cdate": "202612060000",
+      "cycle_state": "Done",
+      "activated": "Dec 06 2026 00:00:00",
+      "deactivated": "Dec 06 2026 14:40:05",
+      "wall_time_min": 880.1,
+      "tasks": []
+    },
+    {
+      "cdate": "202612070000",
+      "cycle_state": "Done",
+      "activated": "Dec 07 2026 00:00:00",
+      "deactivated": "Dec 07 2026 13:50:12",
+      "wall_time_min": 830.2,
+      "tasks": []
+    },
+    {
+      "cdate": "202612080000",
+      "cycle_state": "Done",
+      "activated": "Dec 08 2026 00:00:00",
+      "deactivated": "Dec 08 2026 14:45:09",
+      "wall_time_min": 885.1,
+      "tasks": []
+    },
+    {
+      "cdate": "202612090000",
+      "cycle_state": "Done",
+      "activated": "Dec 09 2026 00:00:00",
+      "deactivated": "Dec 09 2026 14:05:24",
+      "wall_time_min": 845.4,
+      "tasks": []
+    },
+    {
+      "cdate": "202612100000",
+      "cycle_state": "Done",
+      "activated": "Dec 10 2026 00:00:00",
+      "deactivated": "Dec 10 2026 13:50:13",
+      "wall_time_min": 830.2,
+      "tasks": []
+    },
+    {
+      "cdate": "202612110000",
+      "cycle_state": "Done",
+      "activated": "Dec 11 2026 00:00:00",
+      "deactivated": "Dec 11 2026 13:50:08",
+      "wall_time_min": 830.1,
+      "tasks": []
+    },
+    {
+      "cdate": "202612120000",
+      "cycle_state": "Done",
+      "activated": "Dec 12 2026 00:00:00",
+      "deactivated": "Dec 12 2026 13:50:11",
+      "wall_time_min": 830.2,
+      "tasks": []
+    },
+    {
+      "cdate": "202612130000",
+      "cycle_state": "Done",
+      "activated": "Dec 13 2026 00:00:00",
+      "deactivated": "Dec 13 2026 15:10:29",
+      "wall_time_min": 910.5,
+      "tasks": []
+    },
+    {
+      "cdate": "202612140000",
+      "cycle_state": "Done",
+      "activated": "Dec 14 2026 00:00:00",
+      "deactivated": "Dec 14 2026 13:55:21",
+      "wall_time_min": 835.4,
+      "tasks": []
+    },
+    {
+      "cdate": "202612150000",
+      "cycle_state": "Done",
+      "activated": "Dec 15 2026 00:00:00",
+      "deactivated": "Dec 15 2026 13:55:36",
+      "wall_time_min": 835.6,
+      "tasks": []
+    },
+    {
+      "cdate": "202612160000",
+      "cycle_state": "Done",
+      "activated": "Dec 16 2026 00:00:00",
+      "deactivated": "Dec 16 2026 13:50:11",
+      "wall_time_min": 830.2,
+      "tasks": []
+    },
+    {
+      "cdate": "202612170000",
+      "cycle_state": "Done",
+      "activated": "Dec 17 2026 00:00:00",
+      "deactivated": "Dec 17 2026 14:15:22",
+      "wall_time_min": 855.4,
+      "tasks": []
+    },
+    {
+      "cdate": "202612180000",
+      "cycle_state": "Done",
+      "activated": "Dec 18 2026 00:00:00",
+      "deactivated": "Dec 19 2026 01:20:20",
+      "wall_time_min": 1520.3,
+      "tasks": []
+    },
+    {
+      "cdate": "202612190000",
+      "cycle_state": "Active",
+      "activated": "Dec 19 2026 00:00:00",
+      "deactivated": null,
+      "wall_time_min": null,
+      "tasks": [
+        {
+          "name": "ungrib_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224822551",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 13.0
+        },
+        {
+          "name": "ic",
+          "state": "SUCCEEDED",
+          "jobid": "224822657",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 112.0
+        },
+        {
+          "name": "prep_ic",
+          "state": "SUCCEEDED",
+          "jobid": "224822782",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 5.0
+        },
+        {
+          "name": "fcst",
+          "state": "SUCCEEDED",
+          "jobid": "224822973",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 42352.0
+        },
+        {
+          "name": "mpassit_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224825214",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2690.0
+        },
+        {
+          "name": "upp_g00",
+          "state": "SUCCEEDED",
+          "jobid": "224826313",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1309.0
+        },
+        {
+          "name": "mpassit_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224827115",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2172.0
+        },
+        {
+          "name": "upp_g01",
+          "state": "SUCCEEDED",
+          "jobid": "224828418",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1045.0
+        },
+        {
+          "name": "mpassit_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224829464",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2143.0
+        },
+        {
+          "name": "upp_g02",
+          "state": "SUCCEEDED",
+          "jobid": "224830554",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1070.0
+        },
+        {
+          "name": "mpassit_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224831514",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2136.0
+        },
+        {
+          "name": "upp_g03",
+          "state": "SUCCEEDED",
+          "jobid": "224832712",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1062.0
+        },
+        {
+          "name": "mpassit_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224833644",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2134.0
+        },
+        {
+          "name": "upp_g04",
+          "state": "SUCCEEDED",
+          "jobid": "224834942",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1057.0
+        },
+        {
+          "name": "mpassit_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224835924",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2120.0
+        },
+        {
+          "name": "upp_g05",
+          "state": "SUCCEEDED",
+          "jobid": "224837232",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1051.0
+        },
+        {
+          "name": "mpassit_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224838521",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2136.0
+        },
+        {
+          "name": "upp_g06",
+          "state": "SUCCEEDED",
+          "jobid": "224840281",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1066.0
+        },
+        {
+          "name": "mpassit_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224841263",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2130.0
+        },
+        {
+          "name": "upp_g07",
+          "state": "SUCCEEDED",
+          "jobid": "224842468",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1054.0
+        },
+        {
+          "name": "mpassit_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224843174",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2189.0
+        },
+        {
+          "name": "upp_g08",
+          "state": "SUCCEEDED",
+          "jobid": "224844406",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1155.0
+        },
+        {
+          "name": "mpassit_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224844685",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 2230.0
+        },
+        {
+          "name": "upp_g09",
+          "state": "SUCCEEDED",
+          "jobid": "224846054",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 1126.0
+        },
+        {
+          "name": "graphics_full",
+          "state": "DEAD",
+          "jobid": "224847103",
+          "exit_status": 15,
+          "tries": 1,
+          "duration": 36.0
+        },
+        {
+          "name": "archive",
+          "state": "WAITING",
+          "jobid": null,
+          "exit_status": null,
+          "tries": null,
+          "duration": null
+        },
+        {
+          "name": "clean",
+          "state": "SUCCEEDED",
+          "jobid": "224822974",
+          "exit_status": 0,
+          "tries": 1,
+          "duration": 15.0
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_cycles": 16,
+    "active_cycles": 1,
+    "done_cycles": 15,
+    "total_tasks": 27,
+    "succeeded": 25,
+    "running": 0,
+    "queued": 0,
+    "submitting": 0,
+    "waiting": 1,
+    "expired": 0,
+    "dead": 1,
+    "other": 0
+  },
+  "alerts": {
+    "dead_jobs": [
+      {
+        "cycle": "202612190000",
+        "task": "graphics_full",
+        "tries": 1,
+        "jobid": "224847103",
+        "exit_status": 15
+      }
+    ],
+    "stall": false,
+    "stall_since": null,
+    "hung_jobs": []
+  },
+  "default": true,
+  "default_exp": "gaeac6/global10km"
+}
